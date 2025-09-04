@@ -1,0 +1,5 @@
+Prompt: Crie um roteiro para um episódio de podcast sobre “Como aprender programação do zero”
+Prompt: Gere uma introdução envolvente para o episódio
+Prompt: Crie uma chamada final motivadora para o ouvinte continuar estudando
+Prompt: Sugira efeitos sonoros e trilha de fundo para tornar o episódio mais dinâmico
+Prompt: Gere uma descrição para a capa do podcast com estilo moderno e minimalista
